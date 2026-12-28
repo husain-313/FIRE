@@ -1,0 +1,9 @@
+*.xcodeproj
+*.xcworkspace
+Pods/
+Podfile.lock
+build/
+*.ipa
+Payload/
+Preset.json
+Preset.m3u
